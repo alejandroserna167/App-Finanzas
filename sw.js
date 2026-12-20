@@ -1,5 +1,5 @@
 // Mis Finanzas: permite abrir la app sin internet.
-const CACHE = 'mf-v1';
+const CACHE = 'mf-v2';
 const SHELL = ['./', 'index.html', 'lucide.min.js', 'manifest.webmanifest', 'icon-180.png', 'icon-192.png', 'icon-512.png'];
 
 self.addEventListener('install', e => {
